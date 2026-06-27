@@ -528,6 +528,9 @@
   .text-\[\#DADCDC\] {
     color: #DADCDC;
   }
+  .text-\[\#\] {
+    color: #;
+  }
   .text-black {
     color: var(--color-black);
   }
