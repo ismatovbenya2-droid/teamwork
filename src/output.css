@@ -179,6 +179,9 @@
   .relative {
     position: relative;
   }
+  .right-5 {
+    right: calc(var(--spacing) * 5);
+  }
   .right-10 {
     right: calc(var(--spacing) * 10);
   }
@@ -193,6 +196,9 @@
   }
   .left-20 {
     left: calc(var(--spacing) * 20);
+  }
+  .m-0 {
+    margin: 0;
   }
   .m-auto {
     margin: auto;
@@ -256,6 +262,9 @@
   }
   .w-\[80vh\] {
     width: 80vh;
+  }
+  .w-\[100vh\] {
+    width: 100vh;
   }
   .w-full {
     width: 100%;
@@ -410,6 +419,9 @@
   .bg-\[\#DADCDC\] {
     background-color: #DADCDC;
   }
+  .bg-\[\#EFEFEF\] {
+    background-color: #EFEFEF;
+  }
   .bg-\[\#F7F7F7\] {
     background-color: #F7F7F7;
   }
@@ -540,6 +552,13 @@
   .shadow-2xl {
     --tw-shadow: 0 25px 50px -12px var(--tw-shadow-color, rgb(0 0 0 / 0.25));
     box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);
+  }
+  .hover\:bg-\[\#00c65c7f\] {
+    &:hover {
+      @media (hover: hover) {
+        background-color: #00c65c7f;
+      }
+    }
   }
   .hover\:bg-amber-400 {
     &:hover {
