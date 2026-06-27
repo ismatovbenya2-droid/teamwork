@@ -1,140 +1,118 @@
 <!DOCTYPE html>
-<html lang="ru">
+<html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Dily.r</title>
-<link rel="stylesheet" href="./src/output.css">
-<style>
-  body { font-family: 'Inter', sans-serif; }
-</style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./src/output.css">
 </head>
-<body class="bg-white">
+<body>
+    <header class="w-full border-b border-gray-200">
 
-  <div class="h-1.5 bg-gradient-to-r from-emerald-500 to-emerald-400"></div>
+    <div class="max-w-[1400px] mx-auto flex items-center justify-between h-16 px-4">
 
-  <header class="border-b border-gray-100">
-    <div class="max-w-7xl mx-auto px-6 lg:px-10 h-16 flex items-center justify-between">
-      
-      <div class="flex items-center gap-8">
-        <a href="#" class="shrink-0">
-          <img src="images/logo.png" alt="Dily.ru" class="h-8 w-auto">
-        </a>
+        <div class="flex items-center">
 
-        <nav class="hidden lg:flex items-center text-sm font-medium text-gray-700">
-          <a href="#" class="px-4 py-2 hover:text-emerald-600 transition-colors">Доска объявлений</a>
-          <a href="#" class="px-4 py-2 hover:text-emerald-600 transition-colors">Сервисный центр</a>
-          <a href="#" class="px-4 py-2 bg-emerald-50 text-emerald-600 rounded-md font-semibold">Интернет-магазин Dily.ru</a>
-          <a href="#" class="px-4 py-2 hover:text-emerald-600 transition-colors">Скупка</a>
-        </nav>
-      </div>
+            <img src="./images/logo.png" alt="" class="w-28">
 
-      <div class="flex items-center gap-5 text-sm">
-        <button class="flex items-center gap-1.5 text-gray-700 hover:text-emerald-600 transition-colors">
-          <svg class="w-4 h-4 text-emerald-500" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
-            <path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z" />
-            <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1115 0z" />
-          </svg>
-          <span class="font-medium">Москва</span>
-          <svg class="w-3.5 h-3.5 text-gray-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
-            <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 8.25l-7.5 7.5-7.5-7.5" />
-          </svg>
-        </button>
+            <nav class="hidden lg:flex ml-12">
+                <a href="#" class="px-8 h-16 flex items-center text-[15px] hover:text-green-500">
+                    Доска объявлений
+                </a>
 
-        <span class="w-px h-5 bg-gray-200"></span>
+                <a href="#" class="px-8 h-16 flex items-center text-[15px] hover:text-green-500">
+                    Сервисный центр
+                </a>
 
-        <button class="flex items-center gap-1.5 text-gray-700 hover:text-emerald-600 transition-colors font-medium">
-          <svg class="w-4 h-4 text-emerald-500" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
-            <path stroke-linecap="round" stroke-linejoin="round" d="M15.75 6a3.75 3.75 0 11-7.5 0 3.75 3.75 0 017.5 0zM4.501 20.118a7.5 7.5 0 0114.998 0A17.933 17.933 0 0112 21.75c-2.676 0-5.216-.584-7.499-1.632z" />
-          </svg>
-          Вход/ регистрация
-        </button>
-      </div>
-    </div>
-  </header>
+                <a href="#" class="px-8 h-16 flex items-center bg-[#E5FFF0] border-b-4 border-green-500 font-semibold">
+                    Интернет-магазин Dily.ru
+                </a>
 
-  <div class="bg-gray-50 border-b border-gray-100">
-    <div class="max-w-7xl mx-auto px-6 lg:px-10 h-14 flex items-center justify-between gap-6">
-      <div class="flex items-center gap-7 shrink-0">
-        <button class="flex items-center gap-2 text-emerald-600 font-semibold text-sm">
-          <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
-            <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5M3.75 17.25h16.5" />
-          </svg>
-          Каталог товаров
-        </button>
-        <button class="hidden md:flex items-center gap-2 text-gray-700 text-sm font-medium hover:text-emerald-600 transition-colors">
-          <svg class="w-4 h-4 text-emerald-500" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
-            <path stroke-linecap="round" stroke-linejoin="round" d="M8.25 18.75a1.5 1.5 0 11-3 0 1.5 1.5 0 013 0zM18.75 18.75a1.5 1.5 0 11-3 0 1.5 1.5 0 013 0zM3.75 4.5h1.5l1.59 9.54a1.5 1.5 0 001.48 1.21h8.55a1.5 1.5 0 001.48-1.21l1.05-6.04H6.27" />
-          </svg>
-          Доставка и оплата
-        </button>
-      </div>
+                <a href="#" class="px-8 h-16 flex items-center text-[15px] hover:text-green-500">
+                    Скупка
+                </a>
 
-      <div class="flex-1 max-w-xl flex">
-        <input type="text" placeholder="Я хочу купить"
-          class="w-full bg-white border border-gray-200 rounded-l-full px-5 py-2 text-sm text-gray-600 placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-emerald-400">
-        <button class="bg-emerald-500 hover:bg-emerald-600 transition-colors text-white text-sm font-semibold px-6 rounded-r-full">
-          Найти
-        </button>
-      </div>
+            </nav>
 
-      <div class="hidden lg:flex items-center gap-5 shrink-0 text-gray-600">
-        <span class="text-sm font-medium">Поддержка</span>
-        <button class="hover:text-emerald-600 transition-colors" aria-label="Сравнить">
-          <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
-            <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 5.25h16.5M3.75 9.75h10.5M3.75 14.25h6M3.75 18.75h6M17.25 14.25v6m-3-3h6"/>
-          </svg>
-        </button>
-        <button class="hover:text-emerald-600 transition-colors" aria-label="Избранное">
-          <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
-            <path stroke-linecap="round" stroke-linejoin="round" d="M21 8.25c0-2.485-2.099-4.5-4.688-4.5-1.935 0-3.597 1.126-4.312 2.733C11.285 4.876 9.623 3.75 7.688 3.75 5.1 3.75 3 5.765 3 8.25c0 7.22 9 12 9 12s9-4.78 9-12z" />
-          </svg>
-        </button>
-        <button class="hover:text-emerald-600 transition-colors relative" aria-label="Корзина">
-          <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
-            <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 3h1.386c.51 0 .955.343 1.087.835l.383 1.437M7.5 14.25a3 3 0 00-3 3h15.75m-12.75-3h11.218c1.121-2.3 1.94-4.704 2.436-7.18.123-.615-.371-1.197-.998-1.197H5.25M7.5 14.25L5.106 5.272M9.75 18.75a.75.75 0 11-1.5 0 .75.75 0 011.5 0zm9 0a.75.75 0 11-1.5 0 .75.75 0 011.5 0z" />
-          </svg>
-        </button>
-      </div>
-    </div>
-  </div>
-  <section class="relative overflow-hidden bg-gradient-to-r from-orange-50 via-white to-emerald-50">
-    <div class="max-w-7xl mx-auto px-6 lg:px-10 py-16 lg:py-24 grid lg:grid-cols-2 gap-10 items-center">
-
-      <div class="relative z-10">
-        <h1 class="text-4xl sm:text-5xl font-extrabold leading-tight">
-          <span class="text-orange-400">Скидки от</span>
-          <img src="images/logo.png" alt="Dily" class="inline-block h-8 sm:h-10 align-middle ml-2">
-        </h1>
-        <p class="text-3xl sm:text-4xl font-extrabold text-orange-400 mt-3">
-          На смартфоны Samsung
-        </p>
-
-        <button class="mt-8 bg-gradient-to-r from-emerald-500 to-emerald-400 hover:from-emerald-600 hover:to-emerald-500 transition-colors text-white font-semibold px-9 py-3.5 rounded-full shadow-lg shadow-emerald-200">
-          Подробнее
-        </button>
-
-        <div class="flex items-center gap-2 mt-12">
-          <span class="w-2 h-2 rounded-full bg-gray-800"></span>
-          <span class="w-2 h-2 rounded-full bg-gray-300"></span>
-          <span class="w-2 h-2 rounded-full bg-gray-300"></span>
         </div>
-      </div>
+        <div class="hidden lg:flex items-center gap-8">
 
-      <div class="relative h-[420px] sm:h-[480px] lg:h-[520px]">
+            <div class="flex items-center gap-2">
+                <img src="./images/off.png" class="w-4">
+                <span class="text-sm">Москва</span>
+                <img src="./images/down.png" class="w-3">
+            </div>
 
-        <img src="images/2.png" alt="" class="absolute w-64 h-64 left-2 top-2 object-contain">
-        <img src="images/4.png" alt="" class="absolute w-56 h-56 left-4 bottom-0 object-contain">
-        <img src="images/4.png" alt="" class="absolute w-72 h-72 right-0 top-6 object-contain">
+            <div class="flex items-center gap-2">
+                <img src="./images/user.png" class="w-5">
+                <span class="text-sm font-medium">
+                    Вход/ регистрация
+                </span>
+            </div>
 
-        <img src="images/1.png" alt="Samsung phone back" class="absolute w-45 h-82 left-4 top-2 -rotate-12 object-contain">
-        <img src="images/3.png" alt="Samsung phone front" class="absolute w-50 h-90 left-1/2 -translate-x-1/2 bottom-0 -rotate-3 object-contain mr-70">
-        <img src="images/5.png" alt="Samsung phone right" class="absolute w-50 h-80 right-6 top-0 rotate-6 object-contain">
-        <img src="images/6.png" alt="Samsung phone black" class="absolute w-32 h-64 right-0 bottom-4 rotate-12 object-contain">
+        </div>
 
-      </div>
     </div>
-  </section>
+    <div class="max-w-[1400px] mx-auto flex items-center justify-between h-16 px-4">
 
+        <div class="flex items-center gap-10">
+
+            <button class="flex items-center gap-3">
+
+                <img src="./images/menu.png" class="w-5">
+
+                <span class="text-green-500 font-medium">
+                    Каталог товаров
+                </span>
+
+            </button>
+
+            <button class="hidden md:flex items-center gap-3">
+
+                <img src="./images/truck.png" class="w-5">
+
+                <span class="font-medium">
+                    Доставка и оплата
+                </span>
+
+            </button>
+
+        </div>
+        <div class="hidden lg:flex w-[470px] h-10 rounded-full overflow-hidden border">
+
+            <div class="flex items-center gap-3 px-5 flex-1">
+
+                <img src="./images/search.png" class="w-4">
+
+                <input
+                    type="text"
+                    placeholder="Я хочу купить"
+                    class="w-full outline-none text-sm"
+                >
+
+            </div>
+
+            <button class="bg-gray-200 w-[95px] font-semibold">
+                Найти
+            </button>
+
+        </div>
+        <div class="flex items-center gap-8">
+
+            <a href="#" class="hidden lg:block font-medium">
+                Поддержка
+            </a>
+
+            <img src="./images/list.png" class="w-5 cursor-pointer">
+
+            <img src="./images/heart.png" class="w-5 cursor-pointer">
+
+            <img src="./images/cart.png" class="w-5 cursor-pointer">
+
+        </div>
+
+    </div>
+
+</header>
 </body>
 </html>
